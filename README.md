@@ -17,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-For a production build, run `npm run build -- --base=/css-doom/`, the same base path used for GitHub Pages.
+For a production build, run `npm run build:pages`, the same base path used for GitHub Pages.
 
 ## Layout
 
